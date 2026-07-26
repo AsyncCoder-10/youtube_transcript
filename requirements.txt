@@ -1,0 +1,9 @@
+transformers
+
+torch
+torchvision
+torchaudio
+
+gradio
+
+youtube-transcript-api
